@@ -1,0 +1,14 @@
+# Commits sintéticos da versão 2.4.0 (exemplo do ARA 431 Vinil)
+# formato: hash|autor|AAAA-MM-DD|assunto
+a1b2c3d4e5f6|Marina Alves|2026-11-03|feat(player): adiciona fila de reprodução
+b2c3d4e5f6a1|Rafael Costa|2026-11-05|feat(busca): busca por artista e álbum
+c3d4e5f6a1b2|Marina Alves|2026-11-08|feat(exportacao): exporta as notas em Markdown
+d4e5f6a1b2c3|Lia Prado|2026-11-10|feat!: remove o formato legado de playlist
+e5f6a1b2c3d4|Rafael Costa|2026-11-11|fix(audio): corrige o estalo ao trocar de faixa
+f6a1b2c3d4e5|Lia Prado|2026-11-12|fix(capa): ajusta a proporção da capa quadrada
+a7b8c9d0e1f2|Marina Alves|2026-11-14|fix(api): retorna 400 para entrada inválida
+b8c9d0e1f2a3|Rafael Costa|2026-11-15|perf(indice): acelera a indexação da biblioteca
+c9d0e1f2a3b4|Lia Prado|2026-11-16|refactor(nucleo): separa o parser de commits
+d0e1f2a3b4c5|Marina Alves|2026-11-18|docs: documenta o formato do arquivo de commits
+e1f2a3b4c5d6|Lia Prado|2026-11-19|docs: adiciona o guia de privacidade local
+f2a3b4c5d6e7|Rafael Costa|2026-11-20|chore: atualiza o Makefile de testes
